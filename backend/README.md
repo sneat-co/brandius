@@ -1,0 +1,9 @@
+# Brandius backend
+
+Go module for Brandius domain models and reference data.
+
+```bash
+go build ./...
+go test ./...
+golangci-lint run ./...
+```

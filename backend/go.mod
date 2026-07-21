@@ -1,0 +1,8 @@
+module github.com/sneat-co/brandius/backend
+
+go 1.26
+
+require (
+	github.com/sneat-co/sneat-go-core v0.60.3
+	github.com/strongo/validation v0.0.10
+)
