@@ -1,6 +1,6 @@
 module github.com/sneat-co/brandius/backend
 
-go 1.26
+go 1.27.0
 
 require (
 	github.com/sneat-co/sneat-go-core v0.60.3
