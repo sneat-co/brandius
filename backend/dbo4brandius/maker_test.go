@@ -15,6 +15,7 @@ func TestMaker_Validate(t *testing.T) {
 		{name: "only title", maker: Maker{Title: "Only title"}, wantErr: []string{"missing required field", "assetTypes"}},
 		{name: "valid", maker: Maker{Title: "Only title", AssetTypes: []string{"cars"}}},
 		{name: "valid with URL", maker: Maker{Title: "Toyota", AssetTypes: []string{"cars"}, WebsiteURL: "https://toyota.com"}},
+		{name: "invalid title", maker: Maker{Title: "   ", AssetTypes: []string{"cars"}}, wantErr: []string{"title"}},
 		{name: "invalid URL", maker: Maker{Title: "Toyota", AssetTypes: []string{"cars"}, WebsiteURL: " : invalid"}, wantErr: []string{"bad value for field [websiteURL]"}},
 		{name: "invalid model", maker: Maker{Title: "Toyota", AssetTypes: []string{"cars"}, Models: []string{""}}, wantErr: []string{"bad value for field [models[0]]", "missing required field"}},
 	}
