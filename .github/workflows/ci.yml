@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   backend:
-    uses: strongo/cicd/.github/workflows/workflow.yml@v1.27.0
+    uses: strongo/cicd/.github/workflows/workflow.yml@v1.27.6
     permissions:
       contents: write
     secrets:
