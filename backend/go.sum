@@ -1,4 +1,4 @@
 github.com/sneat-co/sneat-go-core v0.91.6 h1:TYzOevWX6NKSTS/YQ2pQva3f++nNRbrJBYMoIqRe6Go=
 github.com/sneat-co/sneat-go-core v0.91.6/go.mod h1:mKOc6Pg14W2li9yuD59PJ0Lnwc+M5kn3wfb0KMN0bcw=
-github.com/strongo/validation v0.0.20 h1:s/jbWWW5XPhkNGJBSl8yeE8FLUFkSAT4ONYLrSBoA1k=
-github.com/strongo/validation v0.0.20/go.mod h1:V5ZKjdtC1tDqodONj5MhqF9kBLxi88hAhS6RlSMNkU4=
+github.com/strongo/validation v0.0.21 h1:lAimHRcCMGfnZdAjT+M6S3nLYmmxz8NP4IicsvDUox8=
+github.com/strongo/validation v0.0.21/go.mod h1:V5ZKjdtC1tDqodONj5MhqF9kBLxi88hAhS6RlSMNkU4=
