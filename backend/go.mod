@@ -6,5 +6,5 @@ toolchain go1.27.5
 
 require (
 	github.com/sneat-co/sneat-go-core v0.91.6
-	github.com/strongo/validation v0.0.20
+	github.com/strongo/validation v0.0.21
 )
